@@ -32,4 +32,16 @@ Skribenten er et nytt moderne system som skal dekke det samme behovet som dagens
 Skribenten vil presentere informasjonen som benyttes slik at saksbehandler kan verifisere at dette er korrekt og oppdatert før saksbehandler sender brevet. Skribenten vil ha en løsning som skal synliggjøre alle eventuelle redigeringer som saksbehandler har gjort for attestant. 
 
 ## 6) Lagringsbegrensning
-Nødvendige personopplysninger for å sammenstille et brev vil ikke lagres i løsningen, det vil kun lagres i arkiv når brevet er ferdigstilt og distribuert. Hver gang saksbehandler åpner opp kladden vil personopplysningene forespøres fra Pesys. Det eneste som vil mellomlagres er eventuelle redigeringer saksbehandler gjør i brevteksten. Skribenten vil ikke gjøre det mulig å lagre brev eller opplysninger lokalt.
+Nødvendige personopplysninger for å sammenstille et brev vil ikke lagres i løsningen, det vil kun lagres i arkiv når brevet er ferdigstilt og distribuert. Hver gang saksbehandler åpner opp kladden vil personopplysningene forespøres fra Pesys (slik at saksbehandler kan se hvordan brevet blir). Det eneste som vil mellomlagres er eventuelle redigeringer saksbehandler gjør i brevteksten. Skribenten vil ikke gjøre det mulig å lagre brev eller opplysninger lokalt. Det skal innføres makstid på mellomlagring av redigering på brevtekst.
+
+## 7) Dataminimering
+Brevmalene er utformet slik at de kun benytter den informasjonen som er nødvendig for å informere bruker godt nok. Skribenten vil kun hente informasjon fra Pesys. Konsekvensene ved å bruke for lite informasjon om bruker, er at bruker ikke får god nok informasjon til å ivareta sine egne interesser.
+
+## 8) Informasjonssikkerhet (Integritet og konfidensialitet)
+I Skribenten kan man kun sende brev, det er eneste endringen man kan utføre. For tilgangsstyring benyttes AzureAD og SAF. Pesys styrer hvilke personopplysninger Skribenten har tilgang til på vegne av saksbehandler.
+
+## 9) Ansvarlighet
+N/A
+
+## 10) Rettferdighet
+Bruker må informeres. Vi ser ingen alternative måter å gjøre dette på som vi tror er bedre.
