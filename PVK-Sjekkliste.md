@@ -1,6 +1,17 @@
 # PVK Sjekkliste
 
 ## 1) Personopplysninger
+Behandling av personopplysninger i Skribenten er begrenset til det som skjer ved produksjon av brev. Utenfor produksjon, vil det ikke være personopplysninger i denne komponenten. 
+ 
+På bakgrunn av bestilling fra saksbehandler, sender Pesys, informasjon til Skribenten, inkludert personopplysninger, og hvilken mal som skal benyttes for å kunne gi bruker forståelig informasjon i form av et brev. Forretningslogikken i valgt brevmal bestemmer hvilke personopplysninger som tilgjengeliggjøres videre til Skribenten.
+
+Funksjonene til Skribenten er begrenset til å ta informasjonen som er mottatt fra Pesys i malen som er bestilt, og flette det sammen med det forhåndsbestemte innholdet i malen.
+
+Skribenten er et redigeringsverktøy for saksbehandler som tilrettelegger for at saksbehandler kan tilpasse informasjonen i brevet. 
+
+Når brevet ferdigstilles, sendes brevet tilbake til Pesys. Ingenting blir lagret i Skribenten, all informasjon “glemmes”. Det vil settes en makstid på hvor lenge et brev kan ligge som kladd før det slettes fra Skribenten 
+
+Datagrunnlaget og personopplysningene som sendes inn vil variere fra brev til brev. 
 
 - Målinger på hvordan saksbehandlere bruker løsningen
 - Målinger av hvilke brev som sendes
@@ -26,6 +37,8 @@ NAV har opplysningplikt ovenfor bruker, og dette må gjøres gjennom brev. Saksb
 Personopplysningene som benyttes i brev er innhentet til saksbehandlingsformål.
 
 ## 4) Lovlighet
+Forvaltningsloven stiller krav til innholdet i brevet.
+NAV har en lovpålagt plikt etter forvaltningsloven til å underrette parten om vedtaket og enkeltvedtakene skal grunngis. Dette følger blant annet av forvaltningsloven §§ 24, 25 og 27
 Skribenten er et nytt moderne system som skal dekke det samme behovet som dagens løsninger. Det vil ikke samles inn flere personopplysninger enn hva det gjøres i dagens løsninger.
 
 ## 5) Riktighet
